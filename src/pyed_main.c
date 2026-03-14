@@ -60,6 +60,8 @@ P_TRIE_A GetBase(const char * szfile)
 						psiz = treSearchTrieA(ptaBase, pybuf, wcslen(pybuf), sizeof(wchar_t), cbfcmpWchar_t);
 						if (NULL != psiz)
 						{
+							*chp++ = ch;
+							*chp   = 0;
 							*psiz = (size_t)wcsdup(chbuf);
 							*lbp++ = (wchar_t *)*psiz;
 						} 
