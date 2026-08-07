@@ -162,7 +162,7 @@ int main()
 						up = down = 0;
 						for (j = 1; j <= 9; ++j)
 						{
-							if (pp - psel >= wcslen(psel) - 1)
+							if ((size_t)(pp - psel) >= (size_t)(wcslen(psel) - 1))
 								break;
 							wprintf(L"%d: %lc\n", j, *pp);
 							cha[j - 1] = *pp;
